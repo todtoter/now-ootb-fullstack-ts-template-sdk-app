@@ -1,0 +1,6 @@
+{
+  "scope": "x_1851113_my_test",
+  "scopeId": "f75ec92749854cf4a04f2c4611b5cf78",
+  "name": "my-test-app-2",
+  "tsconfigPath": "./src/server/tsconfig.json"
+}
